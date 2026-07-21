@@ -1,5 +1,5 @@
 # 🎓 College Companion
-
+[![Live App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://college-companion.streamlit.app)
 A student productivity application built with **Python**, **Streamlit**, **Pandas**, and **Plotly** to help students manage their academic life efficiently.
 
 ---
